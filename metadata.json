@@ -1,0 +1,7 @@
+{
+  "name": "AI Creative Studio",
+  "description": "An all-in-one AI creative suite featuring Magic Eraser, AI Beauty retouching, and AI Image Generation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
